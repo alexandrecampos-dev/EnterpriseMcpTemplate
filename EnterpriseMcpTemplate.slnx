@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EnterpriseMcpTemplate.Abstractions/EnterpriseMcpTemplate.Abstractions.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Application/EnterpriseMcpTemplate.Application.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Domain/EnterpriseMcpTemplate.Domain.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Host.Api/EnterpriseMcpTemplate.Host.Api.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Host.Mcp/EnterpriseMcpTemplate.Host.Mcp.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Infrastructure/EnterpriseMcpTemplate.Infrastructure.csproj" />
+    <Project Path="src/EnterpriseMcpTemplate.Workers.Embedding/EnterpriseMcpTemplate.Workers.Embedding.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EnterpriseMcpTemplate.Tests/EnterpriseMcpTemplate.Tests.csproj" />
+  </Folder>
+</Solution>

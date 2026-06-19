@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "enterprise-mcp-template": {
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp/EnterpriseMcpTemplate.Host.Mcp.csproj"
+      ],
+      "env": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
