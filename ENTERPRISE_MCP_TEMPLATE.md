@@ -12,18 +12,18 @@ Base corporativa para criar servidores MCP em .NET com:
 
 ## Solução
 
-- [EnterpriseMcpTemplate.slnx](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/EnterpriseMcpTemplate.slnx)
+- [EnterpriseMcpTemplate.slnx](/C:/Laboratorio/EnterpriseMcpTemplate/EnterpriseMcpTemplate.slnx)
 
 ## Projetos
 
-- [EnterpriseMcpTemplate.Abstractions](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Abstractions)
-- [EnterpriseMcpTemplate.Domain](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Domain)
-- [EnterpriseMcpTemplate.Application](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Application)
-- [EnterpriseMcpTemplate.Infrastructure](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Infrastructure)
-- [EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp)
-- [EnterpriseMcpTemplate.Host.Api](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Api)
-- [EnterpriseMcpTemplate.Workers.Embedding](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Workers.Embedding)
-- [EnterpriseMcpTemplate.Tests](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/tests/EnterpriseMcpTemplate.Tests)
+- [EnterpriseMcpTemplate.Abstractions](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Abstractions)
+- [EnterpriseMcpTemplate.Domain](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Domain)
+- [EnterpriseMcpTemplate.Application](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Application)
+- [EnterpriseMcpTemplate.Infrastructure](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Infrastructure)
+- [EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp)
+- [EnterpriseMcpTemplate.Host.Api](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Api)
+- [EnterpriseMcpTemplate.Workers.Embedding](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Workers.Embedding)
+- [EnterpriseMcpTemplate.Tests](/C:/Laboratorio/EnterpriseMcpTemplate/tests/EnterpriseMcpTemplate.Tests)
 
 ## Direção arquitetural
 
@@ -37,7 +37,7 @@ Base corporativa para criar servidores MCP em .NET com:
 
 ## MCP oficial já ligado
 
-O projeto [EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp) já usa:
+O projeto [EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp) já usa:
 
 - `AddMcpServer()`
 - `WithStdioServerTransport()`

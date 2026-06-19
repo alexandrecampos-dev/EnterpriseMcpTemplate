@@ -11,18 +11,18 @@ Template corporativo para servidores MCP em .NET com:
 
 ## Solução
 
-- [EnterpriseMcpTemplate.slnx](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/EnterpriseMcpTemplate.slnx)
+- [EnterpriseMcpTemplate.slnx](/C:/Laboratorio/EnterpriseMcpTemplate/EnterpriseMcpTemplate.slnx)
 
 ## Estrutura
 
-- [src/EnterpriseMcpTemplate.Abstractions](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Abstractions)
-- [src/EnterpriseMcpTemplate.Domain](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Domain)
-- [src/EnterpriseMcpTemplate.Application](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Application)
-- [src/EnterpriseMcpTemplate.Infrastructure](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Infrastructure)
-- [src/EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp)
-- [src/EnterpriseMcpTemplate.Host.Api](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Api)
-- [src/EnterpriseMcpTemplate.Workers.Embedding](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Workers.Embedding)
-- [tests/EnterpriseMcpTemplate.Tests](/C:/Laboratorio/LibraryMCP/EnterpriseMcpTemplate/tests/EnterpriseMcpTemplate.Tests)
+- [src/EnterpriseMcpTemplate.Abstractions](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Abstractions)
+- [src/EnterpriseMcpTemplate.Domain](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Domain)
+- [src/EnterpriseMcpTemplate.Application](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Application)
+- [src/EnterpriseMcpTemplate.Infrastructure](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Infrastructure)
+- [src/EnterpriseMcpTemplate.Host.Mcp](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Mcp)
+- [src/EnterpriseMcpTemplate.Host.Api](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Host.Api)
+- [src/EnterpriseMcpTemplate.Workers.Embedding](/C:/Laboratorio/EnterpriseMcpTemplate/src/EnterpriseMcpTemplate.Workers.Embedding)
+- [tests/EnterpriseMcpTemplate.Tests](/C:/Laboratorio/EnterpriseMcpTemplate/tests/EnterpriseMcpTemplate.Tests)
 
 ## Capacidades atuais
 
